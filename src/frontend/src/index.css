@@ -1,0 +1,96 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.1 0.015 265;
+    --foreground: 0.94 0.012 90;
+
+    --card: 0.14 0.018 265;
+    --card-foreground: 0.94 0.012 90;
+
+    --popover: 0.14 0.018 265;
+    --popover-foreground: 0.94 0.012 90;
+
+    --primary: 0.74 0.19 52;
+    --primary-foreground: 0.1 0.015 265;
+
+    --secondary: 0.22 0.025 265;
+    --secondary-foreground: 0.94 0.012 90;
+
+    --muted: 0.2 0.02 265;
+    --muted-foreground: 0.55 0.03 265;
+
+    --accent: 0.74 0.19 52;
+    --accent-foreground: 0.1 0.015 265;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.94 0.012 90;
+
+    --border: 0.22 0.025 265;
+    --input: 0.22 0.025 265;
+    --ring: 0.74 0.19 52;
+
+    --radius: 0.5rem;
+
+    --chart-1: 0.74 0.19 52;
+    --chart-2: 0.6 0.15 200;
+    --chart-3: 0.65 0.18 160;
+    --chart-4: 0.6 0.2 310;
+    --chart-5: 0.55 0.22 25;
+
+    --sidebar: 0.12 0.016 265;
+    --sidebar-foreground: 0.94 0.012 90;
+    --sidebar-primary: 0.74 0.19 52;
+    --sidebar-primary-foreground: 0.1 0.015 265;
+    --sidebar-accent: 0.22 0.025 265;
+    --sidebar-accent-foreground: 0.94 0.012 90;
+    --sidebar-border: 0.22 0.025 265;
+    --sidebar-ring: 0.74 0.19 52;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Bricolage Grotesque", sans-serif;
+  }
+}
+
+.counter-glow {
+  text-shadow: 0 0 40px oklch(0.74 0.19 52 / 0.6), 0 0 80px
+    oklch(0.74 0.19 52 / 0.3), 0 0 120px oklch(0.74 0.19 52 / 0.15);
+}
+
+.counter-glow-negative {
+  text-shadow: 0 0 40px oklch(0.55 0.22 25 / 0.6), 0 0 80px
+    oklch(0.55 0.22 25 / 0.3), 0 0 120px oklch(0.55 0.22 25 / 0.15);
+}
+
+.grid-bg {
+  background-image: linear-gradient(
+      oklch(0.22 0.025 265 / 0.4) 1px,
+      transparent 1px
+    ), linear-gradient(90deg, oklch(0.22 0.025 265 / 0.4) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
